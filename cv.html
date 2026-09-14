@@ -62,6 +62,19 @@ permalink: /cv/
 <div class="cv-entry">
   <div class="cv-when">2026</div>
   <div class="cv-what">
+    <h3>biomed-rag — Biomedical RAG with Span-Level Citations</h3>
+    <p class="cv-where">Solo project · <a href="https://github.com/ngocdung03/biomed-rag">github.com/ngocdung03/biomed-rag</a></p>
+    <ul>
+      <li>Retrieval-augmented QA over a 15,970-document PubMedQA corpus; section-aware chunking keeps character offsets, so each answer sentence carries a passage id and a character range that resolves to the source abstract.</li>
+      <li>Closed-book, BM25 and dense (S-PubMedBert → FAISS) arms over identical questions, generating with Mistral-7B-Instruct-v0.2 under 4-bit NF4. Dense recall@5 97.2% vs 93.9% BM25 (n=970); decision accuracy 10.0% → 50.0% with retrieval; citation spans resolved for 62.5% of answer sentences.</li>
+      <li>Abstention measured on 30 questions whose evidence was removed from the index — 20.0% BM25 / 13.3% dense — and reported as a limitation rather than omitted.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="cv-entry">
+  <div class="cv-when">2026</div>
+  <div class="cv-what">
     <h3>CHORALE — Cross-Vendor Liver Fibrosis Staging</h3>
     <p class="cv-where">MICCAI 2026 CARE-Liver challenge</p>
     <ul>
