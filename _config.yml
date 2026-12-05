@@ -1,15 +1,15 @@
 title: "Ngoc-Dung Nguyen"
-tagline: "AI / Machine Learning Researcher"
+tagline: "AI Researcher — Clinical AI"
 description: >-
-  AI/ML researcher working at the intersection of deep learning and cancer
-  science. Deep survival analysis, prospective cohort data, medical foundation
-  models, and clinical LLM/RAG systems.
+  AI researcher in clinical AI. Predictive models on longitudinal cohort and
+  medical imaging data, deep survival analysis, external validation under
+  acquisition shift, and retrieval-augmented language systems.
 url: "https://ngocdung03.github.io"
 baseurl: ""
 
 author:
   name: "Ngoc-Dung Nguyen"
-  role: "AI / Machine Learning Researcher"
+  role: "AI Researcher — Clinical AI"
   location: "Seongnam, South Korea"
   email: "ngocdungnguyen.hmu@gmail.com"
   github: "ngocdung03"

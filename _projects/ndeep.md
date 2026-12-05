@@ -1,8 +1,8 @@
 ---
-order: 1
+order: 3
 title: "nDeep — Deep Survival Analysis"
 subtitle: "A neural network for time-to-event cancer-risk prediction on prospective cohort data."
-period: "2022 – present"
+period: "2022 – 2026"
 org: "MoAdata"
 summary: "Open-source deep survival model for time-to-event cancer-risk prediction on large prospective cohorts."
 tech: ["PyTorch", "Survival analysis", "Cox PH baseline", "Cohort data"]

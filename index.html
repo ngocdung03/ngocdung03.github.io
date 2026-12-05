@@ -4,13 +4,16 @@ layout: default
 
 <section class="hero">
   <h1>Ngoc-Dung Nguyen</h1>
-  <p class="role">AI / Machine Learning Researcher</p>
+  <p class="role">AI Researcher — Clinical AI</p>
   <p class="lede">
-    I build deep-learning models that turn clinical and prospective cohort data
-    into calibrated, time-to-event risk predictions. Four years of survival
-    modelling on large cancer cohorts, grounded in a biomedical and
-    cancer-science background — now extending toward medical foundation models
-    and retrieval-augmented language systems for clinical questions.
+    I build and validate predictive models on longitudinal cohort and medical
+    imaging data — more than six years of it, grounded in training in public
+    health and epidemiology. Peer-reviewed work includes a first-author cohort
+    study in <em>Cancer Epidemiology, Biomarkers &amp; Prevention</em> and a
+    neural-network survival study in <em>Cancers</em>; a 3D MRI model of mine
+    was evaluated on an unseen scanner vendor (AUC 0.83). I am currently a
+    participating researcher on a government-funded R&amp;D project on dementia
+    risk prediction.
   </p>
   <p class="contact-line">
     <span>Seongnam, South Korea</span>
@@ -54,6 +57,11 @@ layout: default
     R/Python pipelines with pre-specified analysis plans.</p>
   </div>
   <div class="skill-group">
+    <h3>Medical Imaging under Acquisition Shift</h3>
+    <p>3D multi-parametric MRI and retinal imaging; missing-modality fusion and
+    evaluation on scanner vendors and fundus collections unseen in development.</p>
+  </div>
+  <div class="skill-group">
     <h3>Clinical LLM &amp; Retrieval</h3>
     <p>Retrieval-augmented generation over documents — semantic chunking, vector
     retrieval, and quantized local inference — with the evaluation discipline that
@@ -65,12 +73,14 @@ layout: default
 
 <table>
   <tbody>
-    <tr><th>Deep learning</th><td>PyTorch, Transformers, LSTMs, CNNs, deep survival models, TensorFlow</td></tr>
+    <tr><th>Deep learning</th><td>PyTorch, Transformers, CNNs, LSTMs, deep survival models</td></tr>
+    <tr><th>Medical imaging</th><td>Multi-parametric MRI, 3D segmentation (nnU-Net), radiomics, domain generalization and OOD evaluation</td></tr>
     <tr><th>LLM &amp; retrieval</th><td>Retrieval-augmented generation, LangChain, Chroma, Hugging Face Transformers, quantized inference</td></tr>
-    <tr><th>ML &amp; statistics</th><td>scikit-learn, survival analysis (Cox PH), logistic regression, predictive modelling</td></tr>
-    <tr><th>Languages</th><td>Python, R, SQL, STATA, ArcGIS</td></tr>
-    <tr><th>Platforms</th><td>Git, AWS, Docker, Kubernetes, Jupyter</td></tr>
-    <tr><th>Domain</th><td>Cancer epidemiology, cohort and clinical data, medical prognosis, biostatistics</td></tr>
+    <tr><th>ML &amp; statistics</th><td>scikit-learn, survival analysis (Cox PH), IPCW C-index, model calibration, ensembling, Optuna</td></tr>
+    <tr><th>Time series</th><td>Hidden Markov models, LSTM forecasting, walk-forward validation with purging and embargo</td></tr>
+    <tr><th>Languages</th><td>Python, R, SQL, STATA</td></tr>
+    <tr><th>Platforms</th><td>Git, Docker, AWS, Streamlit, Jupyter, LaTeX</td></tr>
+    <tr><th>Domain</th><td>Cohort and clinical data, medical prognosis, medical imaging, cancer epidemiology, biostatistics</td></tr>
   </tbody>
 </table>
 

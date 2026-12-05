@@ -1,5 +1,5 @@
 ---
-order: 3
+order: 6
 title: "Machine-Learning Risk-Factor Analysis"
 subtitle: "Identifying predictive factors of disease from metabolic and epidemiological data."
 period: "2020 – 2021"

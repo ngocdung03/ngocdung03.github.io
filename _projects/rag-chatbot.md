@@ -1,5 +1,5 @@
 ---
-order: 4
+order: 7
 title: "RAG Chatbot — Retrieval-Augmented Document QA"
 subtitle: "Question answering over uploaded PDFs with a locally served open-weights language model."
 period: "2025"

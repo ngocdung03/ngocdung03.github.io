@@ -1,16 +1,24 @@
 ---
-order: 5
+order: 4
 title: "Retinal Imaging and AI for Dementia Risk Prediction"
-subtitle: "A research proposal — study design only. No model has been trained and no results are reported."
-period: "2026"
-org: "Research proposal · CLSA Comprehensive Cohort"
-summary: "Written research proposal specifying a multimodal deep-learning design for predicting incident dementia from fundus photography in the Canadian Longitudinal Study on Aging."
-tech: ["Study design", "Multimodal deep learning", "Retinal imaging", "Cohort data"]
+subtitle: "Government-funded R&D project with a university hospital — study design and data access. No results are reported here."
+period: "2026 – present"
+org: "Mediage · government-funded R&D project"
+summary: "Participating researcher on a dementia risk-prediction project combining retinal and carotid imaging with clinical data from a longitudinal aging cohort; proposed the study design and prepared the CLSA data-access application."
+tech: ["Study design", "Multimodal deep learning", "Retinal imaging", "Survival analysis", "Cohort data"]
 ---
 
-This entry describes a **research proposal**. It sets out a study design and a
-set of candidate methods; no model has been trained, no data have been analysed,
-and no results are reported.
+I am a participating researcher on a government-funded R&D project on
+dementia risk prediction, carried out jointly with a university hospital. I
+proposed the original research objectives and study design, which supported the
+company's funding application, and prepared the content of the data-access
+application to the Canadian Longitudinal Study on Aging (CLSA): study
+objectives, requested variables, and the analysis plan for retinal imaging,
+carotid ultrasound and longitudinal cognitive measures. The project combines
+retinal and carotid imaging with clinical data, using survival models, causal
+inference and multimodal architectures that tolerate missing inputs.
+
+This page describes the study design. No results are reported here.
 
 Dementia affects more than 55 million people worldwide, and the majority remain
 undiagnosed until late symptomatic stages, by which point disease-modifying

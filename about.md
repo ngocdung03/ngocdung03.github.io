@@ -5,9 +5,15 @@ subtitle: Deep learning, survival analysis, and a biomedical foundation.
 permalink: /about/
 ---
 
-I am an AI/ML researcher based in Seongnam, South Korea, working at [MoAdata](https://www.moadata.com/)
-on deep-learning models that predict cancer risk from large-scale prospective
-cohort data — end to end, from the data pipeline through training and evaluation.
+I am an AI researcher in clinical AI, based in Seongnam, South Korea. For more
+than six years I have built and validated predictive models on longitudinal
+cohort and medical imaging data. I currently work at Mediage as a participating
+researcher on a government-funded R&D project on dementia risk prediction,
+carried out jointly with a university hospital. Before that, at
+[MoAdata](https://www.moadata.com/) (2022 – 2026), I developed deep survival
+models on prospective cohorts, a transformer model for multi-cancer risk
+designed as a clinical decision-support tool, and CHORALE, a 3D MRI pipeline
+for liver fibrosis staging evaluated on an unseen scanner vendor.
 
 My path into machine learning came through medicine rather than around it. I
 trained in public health at Hanoi Medical University, then took an MSc at the
@@ -15,8 +21,9 @@ National Cancer Center Graduate School of Cancer Science & Policy in South
 Korea, where I spent two years applying survival analysis to prospective
 epidemiological cohorts. That work produced peer-reviewed studies on thyroid
 cancer risk and on neural-network methods for survival analysis. A later MSc in
-Financial Engineering at WorldQuant University added the stochastic-process and
-quantitative modelling side.
+Financial Engineering at WorldQuant University added time-series modelling on
+noisy, non-stationary data: hidden Markov models, LSTM forecasting, and
+walk-forward validation with purging and embargo periods to prevent leakage.
 
 The combination I care about is a practical one: **deep-learning engineering with
 a real understanding of the clinical outcome being modelled.** Censoring,
@@ -27,13 +34,17 @@ modern architectures.
 
 ## What I am working toward
 
-I want to apply biomedical AI to **clinical intelligence** — medical foundation
-models and retrieval-augmented language systems answering real clinical
-questions. The representation-learning tooling is shared, but the part that
-transfers least often and matters most is the evaluation discipline: survival
-modelling forces you to be precise about calibration, about censoring, and about
-what a metric is actually measuring. Generative clinical systems are at present
-short of exactly that, and it is the gap I want to work in.
+I want to take clinical models the whole way: from development through
+external validation to peer-reviewed publication. A model only creates clinical
+value when it holds on data it was not developed on — other centres, other
+scanners, other cameras — so most of my recent work is about that step:
+CHORALE on an unseen MRI vendor, and fundus grading across four
+out-of-distribution collections (ISBI 2027, under review).
+
+The part that transfers least often and matters most is the evaluation
+discipline: survival modelling forces you to be precise about calibration, about
+censoring, and about what a metric is actually measuring. The same discipline
+applies to retrieval-augmented language systems for clinical questions.
 
 ## Outside the models
 
