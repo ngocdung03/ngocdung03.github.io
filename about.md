@@ -5,9 +5,8 @@ subtitle: Deep learning, survival analysis, and a biomedical foundation.
 permalink: /about/
 ---
 
-I am an AI researcher in clinical AI, based in Seongnam, South Korea. For more
-than six years I have built and validated predictive models on longitudinal
-cohort and medical imaging data. I currently work at Mediage as a participating
+I am an AI researcher in clinical AI, based in Seongnam, South Korea. I build
+and validate predictive models on longitudinal cohort and medical imaging data. I currently work at Mediage as a participating
 researcher on a government-funded R&D project on dementia risk prediction,
 carried out jointly with a university hospital. Before that, at
 [MoAdata](https://www.moadata.com/) (2022 – 2026), I developed deep survival
